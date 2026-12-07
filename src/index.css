@@ -58,6 +58,16 @@ code {
   font-size: 1.125rem;
 }
 
+.support-account-accordion .accordion-button,
+.support-account-accordion .accordion-button:not(.collapsed),
+.support-account-accordion .accordion-button:hover,
+.support-account-accordion .accordion-button:focus,
+.support-account-accordion .accordion-button:active {
+  color: inherit;
+  background-color: #fff;
+  box-shadow: none;
+}
+
 .site-footer__column h2 {
   margin: 0 0 1rem;
   font-size: 1rem;

@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 
 function Hero() {
@@ -16,9 +17,9 @@ function Hero() {
             Online platform to invest in stocks, IPOs, derivatives, mutual
             funds, ETFs, bonds, and more.
           </p>
-          <button type="button" className="btn btn-primary px-4 px-md-5 py-2 fs-5">
+          <Link to="/signup" className="btn btn-primary px-4 px-md-5 py-2 fs-5">
             Sign up for free
-          </button>
+          </Link>
         </div>
       </div>
     </section>
